@@ -1,0 +1,29 @@
+﻿<Window x:Class="Lab_rab1._2_ShakurovA.A_БПИ_23_02.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab_rab1._2_ShakurovA.A_БПИ_23_02"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="500">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Text="Введите x:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="InputX" Grid.Row="0" Grid.Column="1" Margin="5"/>
+        <StackPanel Grid.Row="1" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="5">
+            <Button Content="Arctan(x)" Width="100" Margin="5" Click="Arctan_Click"/>
+            <Button Content="Arccot(x)" Width="100" Margin="5" Click="Arccot_Click"/>
+        </StackPanel>
+        <TextBlock x:Name="Результат" Grid.Row="2" Grid.ColumnSpan="2"
+                   TextWrapping="Wrap" Margin="5" FontSize="14"/>
+    </Grid>
+</Window>
